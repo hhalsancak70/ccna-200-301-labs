@@ -1,0 +1,45 @@
+# CCNA 200-301 Labs
+
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
+![CCNA](https://img.shields.io/badge/exam-CCNA_200--301_v1.1-005073)
+![Labs](https://img.shields.io/badge/labs-1%2F48-2ea44f)
+
+A 48-day series of **exam-style Cisco Packet Tracer labs** that walks through the whole CCNA 200-301 blueprint in order: one topic lab per day, two timed exam simulations, and a two-day final that builds a realistic enterprise network. Every lab is built from an empty topology, with no starting configs.
+
+Earlier, freer-form labs live in [packet-tracer-labs](https://github.com/hhalsancak70/packet-tracer-labs).
+
+Every lab folder has the same layout:
+
+- a working **`.pkt` file**,
+- a **topology diagram** and the **addressing / cabling** tables,
+- **device configs**: a commented rebuild script (`.cfg`) and the exported `show running-config` (`.txt`),
+- **verification** commands with the results and screenshots,
+- **troubleshooting notes** and **what I learned**, including answers to the lab's exam-style questions.
+
+## Labs
+
+| # | Lab | Topics | Exam topics |
+| --- | --- | --- | --- |
+| 01 | [CLI Basics and Secure Device Access](01-cli-device-access/) | Console access from a laptop, `enable secret` vs `enable password`, console/VTY passwords, type 7 encryption, minimum password length, MOTD banner, switch management SVI + default gateway, running vs startup config, `show version` / `show flash` | 2.8 · 5.3 · 5.4 |
+
+## Plan
+
+| Week | Labs | Focus (CCNA domain) |
+| --- | --- | --- |
+| 1 | 01–07 | Device access, switching basics, cabling, IPv4 subnetting and VLSM, IPv6 addressing, VLANs (1.0 · 2.0) |
+| 2 | 08–14 | Trunking/DTP, inter-VLAN routing, CDP/LLDP, EtherChannel, STP (2.0) |
+| 3 | 15–21 | Rapid PVST+, STP protection, the routing table, IPv4/IPv6 static routes, OSPF (2.0 · 3.0) |
+| 4 | 22–28 | OSPF tuning, HSRP, DHCPv4, DNS/DHCPv6, NAT/PAT, NTP/Syslog (3.0 · 4.0) |
+| 5 | 29–35 | SNMP/TFTP, SSH, QoS, standard/extended/IPv6 ACLs, port security (4.0 · 5.0) |
+| 6 | 36–42 | DHCP snooping/DAI, AAA, wireless (SOHO, WLC, WPA2-Enterprise), GRE/IPsec, hardening (2.0 · 5.0) |
+| 7 | 43–48 | Controllers/SDN, REST/JSON, Ansible and AI in network operations, two timed exam simulations, **final enterprise network** (6.0 · all) |
+
+## How to use a lab
+
+1. Install [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer) (free with a Cisco Networking Academy account).
+2. Open the lab folder and read its `README.md`.
+3. Open the `.pkt` to explore the finished lab, or rebuild it from an empty topology with the scripts in `configs/`.
+
+## License
+
+[MIT](LICENSE)
