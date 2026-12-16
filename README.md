@@ -2,7 +2,7 @@
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
 ![CCNA](https://img.shields.io/badge/exam-CCNA_200--301_v1.1-005073)
-![Labs](https://img.shields.io/badge/labs-1%2F48-2ea44f)
+![Labs](https://img.shields.io/badge/labs-2%2F48-2ea44f)
 
 A 48-day series of **exam-style Cisco Packet Tracer labs** that walks through the whole CCNA 200-301 blueprint in order: one topic lab per day, two timed exam simulations, and a two-day final that builds a realistic enterprise network. Every lab is built from an empty topology, with no starting configs.
 
@@ -21,6 +21,7 @@ Every lab folder has the same layout:
 | # | Lab | Topics | Exam topics |
 | --- | --- | --- | --- |
 | 01 | [CLI Basics and Secure Device Access](01-cli-device-access/) | Console access from a laptop, `enable secret` vs `enable password`, console/VTY passwords, type 7 encryption, minimum password length, MOTD banner, switch management SVI + default gateway, running vs startup config, `show version` / `show flash` | 2.8 · 5.3 · 5.4 |
+| 02 | [How a Switch Decides: MAC Table, Flooding and a Hub](02-mac-table-flooding/) | MAC learning from the source address, flooding of broadcasts and unknown unicast, filtering, a hub's repeat-everything behaviour, several MACs per port, static MAC entries, collision vs broadcast domains | 1.1 · 1.13 · 2.1 |
 
 ## Plan
 
