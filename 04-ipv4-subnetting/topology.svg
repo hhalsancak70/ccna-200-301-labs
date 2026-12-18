@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="340" fill="#fff"/>
+  <text x="20" y="26" font-size="13" font-weight="bold" fill="#333">172.16.40.0/24 → 8 × /27 (255.255.255.224)</text>
+  <g stroke="#222" stroke-width="2">
+    <line x1="350" y1="85" x2="130" y2="185"/><line x1="350" y1="85" x2="350" y2="185"/><line x1="350" y1="85" x2="570" y2="185"/>
+    <line x1="130" y1="185" x2="130" y2="265"/><line x1="350" y1="185" x2="350" y2="265"/><line x1="570" y1="185" x2="570" y2="265"/>
+  </g>
+  <g font-family="Menlo, Consolas, monospace" font-size="12" fill="#444">
+    <text x="232" y="112" text-anchor="end">Gi0/0 .1</text>
+    <text x="358" y="152">Gi0/1 .65</text>
+    <text x="468" y="112">Gi0/2 .161</text>
+    <text x="138" y="232">Fa0/1</text><text x="358" y="232">Fa0/1</text><text x="578" y="232">Fa0/1</text>
+  </g>
+  <g>
+    <rect x="310" y="55" width="80" height="30" rx="15" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <text x="350" y="75" font-size="14" font-weight="bold" text-anchor="middle">R1</text>
+    <rect x="95" y="170" width="70" height="30" rx="3" fill="#fff" stroke="#222" stroke-width="1.6"/><text x="130" y="190" font-size="14" font-weight="bold" text-anchor="middle">SW1</text>
+    <rect x="315" y="170" width="70" height="30" rx="3" fill="#fff" stroke="#222" stroke-width="1.6"/><text x="350" y="190" font-size="14" font-weight="bold" text-anchor="middle">SW2</text>
+    <rect x="535" y="170" width="70" height="30" rx="3" fill="#fff" stroke="#222" stroke-width="1.6"/><text x="570" y="190" font-size="14" font-weight="bold" text-anchor="middle">SW3</text>
+    <rect x="95" y="250" width="70" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.5"/><text x="130" y="270" font-size="13" font-weight="bold" text-anchor="middle">PC1</text>
+    <rect x="315" y="250" width="70" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.5"/><text x="350" y="270" font-size="13" font-weight="bold" text-anchor="middle">PC2</text>
+    <rect x="535" y="250" width="70" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.5"/><text x="570" y="270" font-size="13" font-weight="bold" text-anchor="middle">PC3</text>
+  </g>
+  <g font-family="Menlo, Consolas, monospace" font-size="11" fill="#555" text-anchor="middle">
+    <text x="350" y="44">Lo0 172.16.40.222/32</text>
+    <text x="130" y="298">.30</text><text x="350" y="298">.94</text><text x="570" y="298">.190</text>
+  </g>
+  <g font-size="12" font-weight="bold" fill="#1a6aa8" text-anchor="middle">
+    <text x="130" y="322">LAN-A · 172.16.40.0/27</text>
+    <text x="350" y="322">LAN-B · 172.16.40.64/27</text>
+    <text x="570" y="322">LAN-C · 172.16.40.160/27</text>
+  </g>
+</svg>
