@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="820" height="480" fill="#fff"/>
+  <text x="20" y="26" font-size="13" font-weight="bold" fill="#333">10.5.0.0/22 split with VLSM</text>
+  <g stroke="#222" stroke-width="2">
+    <line x1="410" y1="85" x2="210" y2="85"/><line x1="210" y1="85" x2="80" y2="85"/>
+    <line x1="410" y1="85" x2="610" y2="85"/><line x1="610" y1="85" x2="740" y2="85"/>
+    <line x1="210" y1="275" x2="610" y2="275"/>
+    <line x1="210" y1="275" x2="210" y2="400"/><line x1="610" y1="275" x2="610" y2="400"/>
+  </g>
+  <g stroke="#c0392b" stroke-width="2">
+    <line x1="410" y1="85" x2="210" y2="275"/><line x1="410" y1="85" x2="610" y2="275"/>
+  </g>
+  <g font-family="Menlo, Consolas, monospace" font-size="12" fill="#444">
+    <text x="362" y="76" text-anchor="end">Gi0/0 .1</text><text x="458" y="76">Gi0/1 .129</text>
+    <text x="350" y="118" text-anchor="end">Se0/0/0 .225 DCE</text><text x="470" y="118">Se0/0/1 .229 DCE</text>
+    <text x="222" y="236" text-anchor="end">Se0/0/0 .226</text><text x="598" y="236">Se0/0/0 .230</text>
+    <text x="256" y="268">Gi0/1 .233</text><text x="564" y="268" text-anchor="end">Gi0/1 .234</text>
+    <text x="218" y="308">Gi0/0 .1</text><text x="618" y="308">Gi0/0 .193</text>
+  </g>
+  <g fill="#fff" stroke="#222" stroke-width="1.6">
+    <rect x="367" y="69" width="86" height="32" rx="16"/><rect x="167" y="259" width="86" height="32" rx="16"/><rect x="567" y="259" width="86" height="32" rx="16"/>
+    <rect x="172" y="70" width="76" height="30" rx="3"/><rect x="572" y="70" width="76" height="30" rx="3"/>
+    <rect x="172" y="325" width="76" height="30" rx="3"/><rect x="572" y="325" width="76" height="30" rx="3"/>
+  </g>
+  <g fill="#f3f3f3" stroke="#222" stroke-width="1.5">
+    <rect x="40" y="70" width="80" height="30" rx="7"/><rect x="700" y="70" width="80" height="30" rx="7"/>
+    <rect x="170" y="385" width="80" height="30" rx="7"/><rect x="570" y="385" width="80" height="30" rx="7"/>
+  </g>
+  <g font-size="13" font-weight="bold" text-anchor="middle" fill="#111">
+    <text x="410" y="90">R-HQ</text><text x="210" y="280">R-BR1</text><text x="610" y="280">R-BR2</text>
+    <text x="210" y="90">SW-USR</text><text x="610" y="90">SW-SRV</text><text x="210" y="345">SW-B1</text><text x="610" y="345">SW-B2</text>
+    <text x="80" y="90">PC-USR</text><text x="740" y="90">PC-SRV</text><text x="210" y="405">PC-BR1</text><text x="610" y="405">PC-BR2</text>
+  </g>
+  <g font-family="Menlo, Consolas, monospace" font-size="11" fill="#555" text-anchor="middle">
+    <text x="80" y="117">10.5.1.254</text><text x="740" y="117">10.5.2.190</text><text x="210" y="432">10.5.2.126</text><text x="610" y="432">10.5.2.222</text>
+  </g>
+  <g font-size="12" font-weight="bold" fill="#1a6aa8" text-anchor="middle">
+    <text x="145" y="56">HQ-USERS · 10.5.0.0/23</text><text x="675" y="56">HQ-SERVERS · 10.5.2.128/26</text>
+    <text x="210" y="456">BR1-LAN · 10.5.2.0/25</text><text x="610" y="456">BR2-LAN · 10.5.2.192/27</text>
+    <text x="410" y="294">WAN-3 · 10.5.2.232/30</text>
+  </g>
+  <g font-size="12" font-weight="bold" fill="#c0392b">
+    <text x="288" y="172" text-anchor="end">WAN-1 · 10.5.2.224/30</text><text x="532" y="172">WAN-2 · 10.5.2.228/30</text>
+  </g>
+</svg>
