@@ -2,7 +2,7 @@
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
 ![CCNA](https://img.shields.io/badge/exam-CCNA_200--301_v1.1-005073)
-![Labs](https://img.shields.io/badge/labs-5%2F48-2ea44f)
+![Labs](https://img.shields.io/badge/labs-6%2F48-2ea44f)
 
 A 48-day series of **exam-style Cisco Packet Tracer labs** that walks through the whole CCNA 200-301 blueprint in order: one topic lab per day, two timed exam simulations, and a two-day final that builds a realistic enterprise network. Every lab is built from an empty topology, with no starting configs.
 
@@ -25,6 +25,7 @@ Every lab folder has the same layout:
 | 03 | [Interface and Cable Problems: Duplex, Speed, Status Codes](03-interface-cable-issues/) | Straight-through vs crossover and auto-MDIX, interface states (admin down, down/down, up/down, err-disabled), speed and duplex mismatch, CDP duplex-mismatch message, late collisions vs CRC/runts, reading `show interfaces`, port descriptions, shutting unused ports, copper vs multimode vs single-mode fiber | 1.3 · 1.4 |
 | 04 | [IPv4 Addressing, Equal-Size Subnetting and Client Checks](04-ipv4-subnetting/) | Splitting a /24 into 8 × /27 (subnet ID, host range, broadcast), addressing from placement rules, a /32 loopback, connected (C) vs local (L) routes, a wrong host mask and proxy ARP, APIPA, RFC 1918 ranges, reading host addressing on Windows/macOS/Linux | 1.6 · 1.7 · 1.10 |
 | 05 | [VLSM: One Block, Subnets of Different Sizes](05-vlsm/) | One /22 cut into /23, /25, /26, /27 and three /30s (largest first, no gaps), three routers with serial WAN links and DCE clocking, static routes to the branch LANs, default routes to HQ, reading a traceroute from the routing tables, one summary route | 1.6 · 3.3 |
+| 06 | [IPv6 Address Types: GUA, Link-Local, ULA, EUI-64 and Multicast](06-ipv6-addressing/) | Modified EUI-64 worked out by hand and checked against the MAC, a GUA and a ULA on one interface, SLAAC and static hosts with a link-local gateway, static route via a global next hop, default route via link-local + exit interface, solicited-node and other multicast groups, neighbor table vs ARP, shortening addresses | 1.8 · 1.9 · 3.3 |
 
 ## Plan
 
