@@ -2,7 +2,7 @@
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
 ![CCNA](https://img.shields.io/badge/exam-CCNA_200--301_v1.1-005073)
-![Labs](https://img.shields.io/badge/labs-8%2F48-2ea44f)
+![Labs](https://img.shields.io/badge/labs-9%2F48-2ea44f)
 
 A 48-day series of **exam-style Cisco Packet Tracer labs** that walks through the whole CCNA 200-301 blueprint in order: one topic lab per day, two timed exam simulations, and a two-day final that builds a realistic enterprise network. Every lab is built from an empty topology, with no starting configs.
 
@@ -28,6 +28,7 @@ Every lab folder has the same layout:
 | 06 | [IPv6 Address Types: GUA, Link-Local, ULA, EUI-64 and Multicast](06-ipv6-addressing/) | Modified EUI-64 worked out by hand and checked against the MAC, a GUA and a ULA on one interface, SLAAC and static hosts with a link-local gateway, static route via a global next hop, default route via link-local + exit interface, solicited-node and other multicast groups, neighbor table vs ARP, shortening addresses | 1.8 · 1.9 · 3.3 |
 | 07 | [VLANs, Access Ports and a Voice VLAN](07-vlans-access-ports/) | Named VLANs on two switches, access ports, one cable per VLAN between the switches (no trunk yet), a phone and a PC on one port with data + voice VLAN, unused ports parked in a shut-down VLAN, management SVI that stays down without a port in its VLAN, deleted VLAN → inactive ports, `vlan.dat` vs startup-config | 2.1 |
 | 08 | [802.1Q Trunks, the Native VLAN and DTP](08-trunking-dtp/) | One trunk instead of a cable per VLAN, DTP mode combinations (auto/desirable/trunk/access/nonegotiate), static trunks without DTP, native VLAN moved off VLAN 1, allowed VLAN list and `add`, management VLAN across three switches, CDP native VLAN mismatch, reading the three sections of `show interfaces trunk` | 2.1 · 2.2 |
+| 09 | [Inter-VLAN Routing 1: Router-on-a-Stick and the Legacy Method](09-intervlan-roas-legacy/) | 802.1Q subinterfaces with a native VLAN subinterface, static trunk to a router, legacy routing with one router port per VLAN, joining two sites with summary static routes (and a summary that misses one subnet), switch default gateway, wrong encapsulation and shut parent interface, legacy vs ROAS vs L3 switch | 2.1 · 2.2 · 3.3 |
 
 ## Plan
 

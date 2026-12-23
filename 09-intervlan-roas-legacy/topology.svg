@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 785 360" width="785" height="360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="785" height="360" fill="#fff"/>
+  <rect x="15" y="22" width="355" height="290" rx="8" fill="none" stroke="#bbb" stroke-dasharray="5 4"/>
+  <text x="27" y="42" font-size="12" fill="#666" text-anchor="start" font-weight="bold">Site A · router-on-a-stick</text>
+  <rect x="410" y="22" width="355" height="290" rx="8" fill="none" stroke="#bbb" stroke-dasharray="5 4"/>
+  <text x="422" y="42" font-size="12" fill="#666" text-anchor="start" font-weight="bold">Site B · legacy, one port per VLAN</text>
+  <line x1="240" y1="95" x2="560" y2="95" stroke="#222" stroke-width="2"/>
+  <text x="400" y="86" font-size="11" fill="#111" text-anchor="middle" font-weight="bold">10.9.255.0/30</text>
+  <text x="250" y="112" font-size="12" fill="#444" text-anchor="start" font-family="Menlo, Consolas, monospace">Gi0/1 .1</text>
+  <text x="550" y="112" font-size="12" fill="#444" text-anchor="end" font-family="Menlo, Consolas, monospace">Gi0/2 .2</text>
+  <line x1="200" y1="110" x2="200" y2="165" stroke="#222" stroke-width="2"/>
+  <text x="208" y="132" font-size="12" fill="#444" text-anchor="start" font-family="Menlo, Consolas, monospace">Gi0/0 ↔ Gi0/1</text>
+  <text x="208" y="148" font-size="10" fill="#555" text-anchor="start" font-family="Menlo, Consolas, monospace">trunk · native 99</text>
+  <line x1="585" y1="110" x2="585" y2="165" stroke="#222" stroke-width="2"/>
+  <line x1="615" y1="110" x2="615" y2="165" stroke="#222" stroke-width="2"/>
+  <text x="577" y="132" font-size="12" fill="#444" text-anchor="end" font-family="Menlo, Consolas, monospace">Gi0/0</text>
+  <text x="577" y="148" font-size="10" fill="#555" text-anchor="end" font-family="Menlo, Consolas, monospace">Fa0/23 · V110</text>
+  <text x="623" y="132" font-size="12" fill="#444" text-anchor="start" font-family="Menlo, Consolas, monospace">Gi0/1</text>
+  <text x="623" y="148" font-size="10" fill="#555" text-anchor="start" font-family="Menlo, Consolas, monospace">Fa0/24 · V120</text>
+  <line x1="200" y1="195" x2="110" y2="250" stroke="#222" stroke-width="2"/>
+  <line x1="200" y1="195" x2="290" y2="250" stroke="#222" stroke-width="2"/>
+  <line x1="600" y1="195" x2="510" y2="250" stroke="#222" stroke-width="2"/>
+  <line x1="600" y1="195" x2="690" y2="250" stroke="#222" stroke-width="2"/>
+  <rect x="160" y="80" width="80" height="30" rx="15" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <text x="200" y="100" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">R1</text>
+  <rect x="560" y="80" width="80" height="30" rx="15" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <text x="600" y="100" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">R2</text>
+  <rect x="160" y="165" width="80" height="30" rx="3" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <text x="200" y="185" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">SW1</text>
+  <rect x="560" y="165" width="80" height="30" rx="3" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <text x="600" y="185" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">SW2</text>
+  <text x="246" y="195" font-size="10" fill="#2e7d32" text-anchor="start" font-family="Menlo, Consolas, monospace">Vlan99 .2</text>
+  <rect x="72" y="250" width="76" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.6"/>
+  <text x="110" y="270" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">PC-A1</text>
+  <text x="110" y="297" font-size="10" fill="#1a6aa8" text-anchor="middle" font-family="Menlo, Consolas, monospace">10.9.10.10 · V10</text>
+  <rect x="252" y="250" width="76" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.6"/>
+  <text x="290" y="270" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">PC-A2</text>
+  <text x="290" y="297" font-size="10" fill="#b5651d" text-anchor="middle" font-family="Menlo, Consolas, monospace">10.9.20.10 · V20</text>
+  <rect x="472" y="250" width="76" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.6"/>
+  <text x="510" y="270" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">PC-B1</text>
+  <text x="510" y="297" font-size="10" fill="#6a3d9a" text-anchor="middle" font-family="Menlo, Consolas, monospace">10.9.110.10 · V110</text>
+  <rect x="652" y="250" width="76" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.6"/>
+  <text x="690" y="270" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">PC-B2</text>
+  <text x="690" y="297" font-size="10" fill="#00838f" text-anchor="middle" font-family="Menlo, Consolas, monospace">10.9.120.10 · V120</text>
+  <text x="128" y="222" font-size="12" fill="#444" text-anchor="end" font-family="Menlo, Consolas, monospace">Fa0/1</text>
+  <text x="272" y="222" font-size="12" fill="#444" text-anchor="start" font-family="Menlo, Consolas, monospace">Fa0/2</text>
+  <text x="528" y="222" font-size="12" fill="#444" text-anchor="end" font-family="Menlo, Consolas, monospace">Fa0/1</text>
+  <text x="672" y="222" font-size="12" fill="#444" text-anchor="start" font-family="Menlo, Consolas, monospace">Fa0/2</text>
+  <text x="200" y="64" font-size="10" fill="#555" text-anchor="middle" font-family="Menlo, Consolas, monospace">Gi0/0.10 · .20 · .99 (native)</text>
+  <text x="600" y="64" font-size="10" fill="#555" text-anchor="middle" font-family="Menlo, Consolas, monospace">Gi0/0 .110.1 · Gi0/1 .120.1</text>
+  <text x="392" y="340" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">R1: 10.9.96.0/19 → R2  ·  R2: 10.9.0.0/19 → R1</text>
+</svg>
