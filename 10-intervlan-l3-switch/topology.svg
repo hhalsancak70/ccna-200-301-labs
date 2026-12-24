@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="440" fill="#fff"/>
+  <line x1="380" y1="70" x2="380" y2="145" stroke="#222" stroke-width="2"/>
+  <text x="390" y="100" font-size="12" fill="#444" text-anchor="start" font-family="Menlo, Consolas, monospace">Gi0/0 .1 ↔ Gi0/1 .2 (routed)</text>
+  <text x="390" y="116" font-size="11" fill="#111" text-anchor="start" font-weight="bold">10.10.255.0/30</text>
+  <line x1="380" y1="175" x2="220" y2="245" stroke="#222" stroke-width="2"/>
+  <text x="262" y="200" font-size="12" fill="#444" text-anchor="end" font-family="Menlo, Consolas, monospace">Gi0/2 ↔ Gi0/1</text>
+  <text x="262" y="216" font-size="10" fill="#555" text-anchor="end" font-family="Menlo, Consolas, monospace">trunk · native 999 · 10,20,99</text>
+  <line x1="380" y1="175" x2="560" y2="245" stroke="#222" stroke-width="2"/>
+  <text x="470" y="196" font-size="12" fill="#444" text-anchor="start" font-family="Menlo, Consolas, monospace">Fa0/1 · VLAN 40</text>
+  <line x1="220" y1="275" x2="140" y2="340" stroke="#222" stroke-width="2"/>
+  <line x1="220" y1="275" x2="300" y2="340" stroke="#222" stroke-width="2"/>
+  <rect x="335" y="40" width="90" height="30" rx="15" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <text x="380" y="60" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">R-EDGE</text>
+  <text x="440" y="40" font-size="11" fill="#555" text-anchor="start" font-family="Menlo, Consolas, monospace">Lo0 8.8.8.8/32</text>
+  <rect x="330" y="145" width="100" height="30" rx="3" fill="#e8f0f8" stroke="#222" stroke-width="1.6"/>
+  <text x="380" y="165" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">DSW1</text>
+  <text x="440" y="152" font-size="10" fill="#6a3d9a" text-anchor="start" font-family="Menlo, Consolas, monospace">ip routing · L3 3560</text>
+  <text x="440" y="166" font-size="10" fill="#6a3d9a" text-anchor="start" font-family="Menlo, Consolas, monospace">Vlan10/20/40/99 = .1</text>
+  <rect x="180" y="245" width="80" height="30" rx="3" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <text x="220" y="265" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">ASW1</text>
+  <text x="266" y="280" font-size="10" fill="#2e7d32" text-anchor="start" font-family="Menlo, Consolas, monospace">Vlan99 .2</text>
+  <rect x="523" y="245" width="74" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.6"/>
+  <text x="560" y="265" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">SRV1</text>
+  <text x="560" y="292" font-size="10" fill="#b5651d" text-anchor="middle" font-family="Menlo, Consolas, monospace">10.10.40.10</text>
+  <rect x="105" y="340" width="70" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.6"/>
+  <text x="140" y="360" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">PC1</text>
+  <text x="140" y="387" font-size="10" fill="#1a6aa8" text-anchor="middle" font-family="Menlo, Consolas, monospace">10.10.10.10 · V10</text>
+  <rect x="265" y="340" width="70" height="30" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="1.6"/>
+  <text x="300" y="360" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">PC2</text>
+  <text x="300" y="387" font-size="10" fill="#b5651d" text-anchor="middle" font-family="Menlo, Consolas, monospace">10.10.20.10 · V20</text>
+  <text x="158" y="305" font-size="12" fill="#444" text-anchor="end" font-family="Menlo, Consolas, monospace">Fa0/1</text>
+  <text x="282" y="305" font-size="12" fill="#444" text-anchor="start" font-family="Menlo, Consolas, monospace">Fa0/2</text>
+  <text x="380" y="420" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">R-EDGE: 10.10.0.0/16 → DSW1  ·  DSW1: 0.0.0.0/0 → R-EDGE</text>
+</svg>
